@@ -4,4 +4,4 @@ __pycache__/
 db/legal_ai.db
 data/
 *.pdf
-.env
+.env".vscode/" 
