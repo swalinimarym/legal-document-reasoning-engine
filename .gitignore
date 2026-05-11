@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+db/legal_ai.db
+data/
+*.pdf
+.env
